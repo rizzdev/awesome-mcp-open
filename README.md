@@ -273,6 +273,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[Trivy](https://github.com/aquasecurity/trivy-mcp)** · Official Aqua Security plugin turning Trivy into an MCP server for local vulnerability, misconfiguration and secret scanning of code, containers and repos
 - **[Vault](https://github.com/hashicorp/vault-mcp-server)** · Official HashiCorp MCP server exposing your self-hosted Vault instance's secrets, mounts and policies to AI clients · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Wazuh](https://github.com/gbrigandi/mcp-server-wazuh)** · Rust MCP server bridging a self-hosted Wazuh SIEM/Indexer to AI clients for alert and threat-context queries · $\textcolor{red}{\textsf{fiddly setup}}$
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle)** · Local MCP server and CLI for AI-assisted dev hygiene: secret scanning, destructive-command interception, quality/test gates, and flaky-test detection. `Node.js` · npm 1,038/wk · 2026-11-30
 
 ---
 
