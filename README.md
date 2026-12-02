@@ -226,6 +226,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[Scrumboy](https://github.com/markrai/scrumboy)** 🌿 · Self-hosted kanban and issue tracking with realtime collaboration, automation, and MCP-compatible client support · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Taskwarrior](https://github.com/awwaiid/mcp-server-taskwarrior)** · Manage tasks in the local Taskwarrior CLI task manager
 - **[Vikunja](https://github.com/democratize-technology/vikunja-mcp)** · Manage projects, tasks and labels on a self-hosted Vikunja instance · $\textcolor{red}{\textsf{fiddly setup}}$
+- **[Agent Desk](https://github.com/yellowstake/agent-desk)** · Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law
 
 <a id="communication"></a>
 ## 💬 Communication
