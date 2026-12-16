@@ -200,6 +200,8 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[Unity](https://github.com/CoplayDev/unity-mcp)** · Bridges AI assistants to the Unity Editor to manage assets, control scenes, edit scripts, and automate tasks · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Z-Image Studio](https://github.com/iconben/z-image-studio)** 🌿 · Local CLI, web UI, and MCP server for the Z-Image-Turbo text-to-image model, running fully on your machine · $\textcolor{red}{\textsf{heavy}}$
 
+- **[CADground](https://github.com/flatlogic/cadground)** · Inspects real-world scans, takes measurements and reconstructs editable CAD through a local 3D workspace and MCP server
+
 <a id="memory"></a>
 ## 🧠 Memory
 
