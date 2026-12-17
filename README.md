@@ -138,6 +138,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 ## 🛠️ Developer Tools
 
 - **[ast-grep](https://github.com/ast-grep/ast-grep-mcp)** · Exposes ast-grep structural code search and codemod rewriting as MCP tools
+- **[Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp)** · Local read-only MCP server for VODKA GTA VI PC: hardware checks, 36 GPU guides, troubleshooting, SHA-256 hash verification, and frame-time analysis
 - **[Commands](https://github.com/g0t4/mcp-server-commands)** · Run arbitrary shell commands or direct executables on the host machine via a runProcess tool
 - **[DevDocs](https://github.com/cyberagiinc/DevDocs)** · Crawl and index any tech documentation site into a private, searchable MCP knowledge base · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** · Read, write, edit, move, search, and manage files and directories on the local filesystem with configurable root access control
