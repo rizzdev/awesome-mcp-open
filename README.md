@@ -250,6 +250,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[Mastodon](https://github.com/VitexSoftware/mastodon-mcp-server)** · MCP server for posting statuses, reading timelines, and managing accounts on any self-hosted Mastodon instance
 - **[Postiz](https://github.com/gitroomhq/postiz-app)** · Self-hosted social media scheduler with a built-in MCP server for posting and scheduling across Mastodon, Bluesky, X, LinkedIn and 20+ other networks · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Reddit MCP Buddy](https://github.com/karanb192/reddit-mcp-buddy)** · Browses Reddit posts, searches content, and analyzes user activity with no API key required
+- **[traxy](https://github.com/traxy-ai/traxy-plugin)** · AI GTM engine MCP server (`https://api.traxy.ai/api/v1/mcp`) for B2B teams to find ICP leads and run LinkedIn and email outbound with user approval.
 - **[XActions](https://github.com/nirholas/XActions)** 🌿 · Scrapes, posts, and automates X/Twitter accounts through MCP tools, a CLI, and browser scripts, no API keys needed
 
 <a id="maps-location"></a>
