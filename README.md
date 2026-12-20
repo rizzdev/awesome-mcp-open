@@ -215,6 +215,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[Neo4j Memory](https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-memory)** · Official Neo4j Labs MCP server that persists entities and relations as a knowledge graph in a self-run Neo4j database · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian)** · Read, search and edit notes in a local Obsidian vault via the Local REST API community plugin · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[OpenMemory](https://github.com/mem0ai/mem0/tree/main/openmemory)** · Self-hostable local memory layer with an MCP server, Postgres/Qdrant storage, and a UI for browsing stored memories across MCP clients · $\textcolor{red}{\textsf{fiddly setup}}$
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 <a id="productivity-tasks"></a>
 ## 📋 Productivity & Tasks
