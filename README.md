@@ -147,6 +147,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[GitHub](https://github.com/github/github-mcp-server)** · Self-hosted server exposing GitHub repository, issue, PR, and code-search operations to MCP clients · $\textcolor{red}{\textsf{heavy}}$
 - **[Language Server (LSP)](https://github.com/isaacphi/mcp-language-server)** · Wraps any language server to expose LSP definitions, references, rename, and diagnostics as MCP tools
 - **[MarkItDown](https://github.com/microsoft/markitdown)** · Convert PDFs, Office docs, images, and more to markdown for LLM consumption
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** · Measures an existing model response and returns signals with their provenance and availability
 - **[OpenAPI](https://github.com/ivo-toby/mcp-openapi-server)** · Turn any local or remote OpenAPI specification into callable MCP tools, prompts, and resources
 - **[Pandoc](https://github.com/vivekVells/mcp-pandoc)** · Convert documents between Markdown, HTML, PDF, DOCX, and other formats using local Pandoc · $\textcolor{red}{\textsf{fiddly setup}}$
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** · Structures dynamic, revisable step-by-step reasoning for complex problem solving
