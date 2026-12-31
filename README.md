@@ -133,6 +133,7 @@ Some of these work fine but come with a catch you'll want to know about first. T
 - **[OpenTelemetry (Traceloop)](https://github.com/traceloop/opentelemetry-mcp-server)** · Query and analyze OpenTelemetry traces from self-hosted Jaeger or Tempo backends for debugging and LLM observability
 - **[Prometheus](https://github.com/pab1it0/prometheus-mcp-server)** · Query and analyze metrics from a self-hosted Prometheus server using PromQL
 - **[Trino MCP Server](https://github.com/tuannvm/mcp-trino)** 🌿 · High-performance Go server letting AI agents query and explore self-hosted Trino data warehouses
+- **[Public Data Desk](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp)** 🌿 · Searches US federal contracts, grants, and healthcare providers from a local Node.js server with no dependencies or required account
 
 <a id="developer-tools"></a>
 ## 🛠️ Developer Tools
